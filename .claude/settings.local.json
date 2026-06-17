@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ps:*)",
+      "Bash(rtk ls:*)",
+      "Bash(rtk read:*)",
+      "Bash(rtk git:*)",
+      "Bash(rtk curl:*)",
+      "Bash(rtk docker:*)"
+    ]
+  }
+}
